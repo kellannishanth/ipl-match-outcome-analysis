@@ -1,15 +1,13 @@
 # Statistical Analysis of Factors Influencing IPL Match Outcomes
 
-Data Analytics module project, MSc Human-Centred AI, TU Dublin. Team project (3 members).
-
-**My part:** *add what you built here, for example the data cleaning, a model or the charts.*
+Data Analytics module project, MSc Human-Centred AI, TU Dublin.
 
 ## Questions
 1. Which match factors most affect the chance of winning?
 2. Does batting first or chasing change the chance of winning?
 
 ## Data
-IPL Men's Cricket Matches Data 2008–2023 (Tomar, 2023, Kaggle). About 240,000 ball-by-ball rows. After cleaning, **681 matches** were used. Add the dataset link here. Do not upload the raw file if the licence does not allow it.
+IPL Men's Cricket Matches Data 2008–2023 (Tomar, 2023, Kaggle). About 240,000 ball-by-ball rows. After cleaning, **681 matches** were used. https://www.kaggle.com/datasets/utkarshtomar736/ipl-mens-cricket-matches-data-2008-2023
 
 ## What I did
 - **Cleaned the data:** merged renamed teams (for example Delhi Daredevils → Delhi Capitals), removed short-lived teams, kept India venues only, fixed season formats
